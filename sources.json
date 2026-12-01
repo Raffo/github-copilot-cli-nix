@@ -1,19 +1,19 @@
 {
-  "version": "1.0.117",
+  "version": "1.0.118",
   "x86_64-linux": {
-    "name": "github-copilot-1.0.117-linux-x64.tgz",
-    "hash": "sha256-CAKHZxecKD34LRyosOuABOasjqnppdK5uC1S3Xubg34="
+    "name": "github-copilot-1.0.118-linux-x64.tgz",
+    "hash": "sha256-TqLH8pkRS28bRJ2wwmSX8CjJFBgNYAz4SrtQZf1uJZo="
   },
   "aarch64-linux": {
-    "name": "github-copilot-1.0.117-linux-arm64.tgz",
-    "hash": "sha256-1UhWAWbaL20fV9eASAJeXDEVwYBh5YFMSmfUOEgeS1s="
+    "name": "github-copilot-1.0.118-linux-arm64.tgz",
+    "hash": "sha256-giX1LTz1R45EAT+X9nkVUFEFNgM6/NB65B+YNlbuFeM="
   },
   "x86_64-darwin": {
-    "name": "github-copilot-1.0.117-darwin-x64.tgz",
-    "hash": "sha256-5iPJOW7/T3yC3GkOuUOy6Ak/+ZgqLo8ZWL1G5iG8blQ="
+    "name": "github-copilot-1.0.118-darwin-x64.tgz",
+    "hash": "sha256-XamNA76T9LHlSSPXkaDQQeWCGEm/KTxtMa2hmh+lgkU="
   },
   "aarch64-darwin": {
-    "name": "github-copilot-1.0.117-darwin-arm64.tgz",
-    "hash": "sha256-q5y/dwcHEuTNa6cdyWz1YQJCWs8x9yp59ObE8QUODHI="
+    "name": "github-copilot-1.0.118-darwin-arm64.tgz",
+    "hash": "sha256-v0VU2zATypRWxM7crTGxNqrrjAru/fSCwIa9N+me7mw="
   }
 }
